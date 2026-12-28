@@ -38,7 +38,7 @@ sqlalchemy>=1.4.0
 psycopg2-binary>=2.9.0
 
 # Logging and monitoring
-structlog>=22.1.0
+structlog>=26.1.0
 
 # Security and cryptography
 cryptography>=38.0.0
